@@ -20,8 +20,7 @@ from esg_engine import (
 )
 
 st.set_page_config(
-    page_title="ESG 數據決策平臺 - 循環材",
-    page_icon="🌿",
+    page_title="ESG 數據決策平臺 - 循環與再生材",
     layout="wide",
 )
 
@@ -111,7 +110,7 @@ else:
 st.markdown(
     """
     <h1 style="font-size: 3.5rem; color: #fcccb6; margin-bottom: 0.25rem; line-height: 1.3;">
-        ESG 數據決策平臺 - 循環材
+        ESG 數據決策平臺 - 循環與再生材
     </h1>
     """,
     unsafe_allow_html=True,
